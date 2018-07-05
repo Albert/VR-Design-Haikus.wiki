@@ -21,9 +21,9 @@ _The pull request will automatically get recorded in the Project Tab_
 
 **Review process**
 1. Preview the project
-If Failed
+* If Failed
    1. Assign back to developer who worked on the project previously in Issues tab
-If Passed
+* If Passed
    1. Close the issue
    
 
