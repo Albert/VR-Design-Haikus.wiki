@@ -16,6 +16,7 @@ _The project that was created will get automatically added to the To Do on the K
 1. Finish up last commits into the project
 2. Push code into remote
 3. In GitHub create pull request
+4. Assign reviewer in the pull request
 4. Assign project to reviewer in the Issues tab
 _The pull request will automatically get recorded in the Project Tab_
 
